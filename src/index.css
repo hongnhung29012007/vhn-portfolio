@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  
+  --color-vhn-blue: hsl(207, 52%, 86%);
+  --color-vhn-blue-light: hsl(207, 60%, 93%);
+  --color-vhn-cream: #f5edd8;
+  --color-vhn-brown: hsl(20, 52%, 14%);
+  --color-vhn-burgundy: hsl(345, 62%, 30%);
+  --color-y2k-blue: #4a8fd4;
+  --color-y2k-yellow: #f0e168;
+}
+
+/* Custom base styles */
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-vhn-blue);
+  color: var(--color-vhn-brown);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--color-vhn-brown);
+}
+
+/* Custom Scrapbook shadow styles */
+.scrapbook-card {
+  background-color: white;
+  border: 2px solid var(--color-vhn-brown);
+  box-shadow: 4px 4px 0px 0px var(--color-vhn-brown);
+  transition: all 0.2s ease-in-out;
+}
+
+.scrapbook-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--color-vhn-brown);
+}
+
+.scrapbook-card-cream {
+  background-color: var(--color-vhn-cream);
+  border: 2px solid var(--color-vhn-brown);
+  box-shadow: 4px 4px 0px 0px var(--color-vhn-brown);
+  transition: all 0.2s ease-in-out;
+}
+
+.scrapbook-card-cream:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--color-vhn-brown);
+}
+
+.scrapbook-card-light-blue {
+  background-color: var(--color-vhn-blue-light);
+  border: 2px solid var(--color-vhn-brown);
+  box-shadow: 4px 4px 0px 0px var(--color-vhn-brown);
+  transition: all 0.2s ease-in-out;
+}
+
+.scrapbook-card-light-blue:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--color-vhn-brown);
+}
+
+/* Y2K Scrapbook Tape Effect */
+.scrapbook-tape {
+  position: absolute;
+  width: 90px;
+  height: 28px;
+  background-color: rgba(245, 237, 216, 0.6);
+  backdrop-filter: blur(1px);
+  border-left: 2px dashed rgba(54, 33, 24, 0.3);
+  border-right: 2px dashed rgba(54, 33, 24, 0.3);
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.05);
+  z-index: 10;
+}
+
+/* Styled scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-vhn-blue-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-vhn-burgundy);
+  border: 2px solid var(--color-vhn-blue-light);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-vhn-brown);
+}
+
+/* Custom animations helper */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--tw-rotate, 0deg));
+  }
+  50% {
+    transform: translateY(-8px) rotate(calc(var(--tw-rotate, 0deg) + 2deg));
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
