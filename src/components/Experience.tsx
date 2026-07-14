@@ -15,6 +15,35 @@ export default function Experience() {
     },
     {
       year: "2025",
+      role: "Thực tập sinh Phân tích Đầu tư",
+      org: "Công ty Cổ phần Chứng khoán SSI",
+      bullets: [
+        "Nghiên cứu thị trường tài chính, phân tích sâu các chỉ số kinh doanh và lập báo cáo định giá chuyên nghiệp.",
+        <span key="ssi-reports">
+          Trực tiếp thực hiện 2 báo cáo phân tích chuyên sâu doanh nghiệp:{" "}
+          <a
+            href="https://docs.google.com/document/d/1rm3P9RZ7shA2WsMOKadq6696F9PCY094ow7fPdySYck/edit?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-vhn-burgundy underline font-bold hover:text-vhn-brown transition-colors"
+          >
+            Báo cáo phân tích NKG (CTCP Thép Nam Kim)
+          </a>{" "}
+          và{" "}
+          <a
+            href="https://docs.google.com/document/d/1WVsWHDMD1kKZoCc8xGUY0bVSHBbAt87gaj9w0phFGNs/edit?tab=t.0#heading=h.qa64m5r3mbyb"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-vhn-burgundy underline font-bold hover:text-vhn-brown transition-colors"
+          >
+            Báo cáo phân tích NVL (CTCP Tập đoàn Đầu tư Địa ốc NOVA)
+          </a>.
+        </span>,
+        "Đề xuất các khuyến nghị đầu tư dựa trên mô hình định giá chi tiết, phân tích rủi ro và tiềm năng tăng trưởng ngành."
+      ],
+    },
+    {
+      year: "2025",
       role: "Intern Quản lý Dự án",
       org: "UWE Bristol",
       bullets: [
